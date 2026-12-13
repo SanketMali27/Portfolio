@@ -20,6 +20,9 @@ export const CERTIFICATIONS: CertificationItem[] = [
     date: 'October 2026',
     duration: '75 Hours',
     typeLabel: 'Course Completion (75 Hours)',
+    credentialId: 'UC-ed92062-d52a-47d7-819f-ad47a5a8bd46',
+    verificationUrl: 'https://www.udemy.com/certificate/UC-ed920621-d52a-47d7-819f-ad47a5a8bd46/',
+    imageUrl: 'https://res.cloudinary.com/doqqy5ays/image/upload/v1797142168/ai-cert_xyfkkw.jpg',
     description:
       'Completed a 75-hour hands-on curriculum covering LLM guardrails, gateway architecture, prompt-injection defenses, red-team testing, and observability for AI applications.',
     skills: [
@@ -30,6 +33,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
       'AI Security',
     ],
   },
+
   {
     id: 'full-stack-genai-agentic-python',
     title: 'Full Stack Generative & Agentic AI with Python',

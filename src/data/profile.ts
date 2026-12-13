@@ -45,7 +45,7 @@ export const PROFILE = {
   githubUrl: 'https://github.com/SanketMali27',
   linkedinUrl: 'https://linkedin.com/in/sanket-mali27',
   leetcodeUrl: 'https://leetcode.com/u/sanketmali27/',
-  resumeUrl: 'https://drive.google.com/file/d/14sO7cauC2SsHc-t2XM2gFRuU7wcvJKpI/view?usp=sharing',
+  resumeUrl: 'https://drive.google.com/file/d/1CzRpYtN7JbMLez4J9Eg9gFMXO0xEHzwG/view?usp=sharing',
   liveUrl: 'https://portfolio-iota-six-fghvbmyvbm.vercel.app/',
   repoUrl: 'https://github.com/SanketMali27/Portfolio',
 } as const;
@@ -107,9 +107,9 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
 
 export const ACHIEVEMENTS: AchievementItem[] = [
   {
-    id: 'leetcode-400',
-    title: '400+ LeetCode Problems Solved',
-    metric: '400+ Solved',
+    id: 'leetcode-700',
+    title: '700+ LeetCode Problems Solved',
+    metric: '700+ Solved',
     subtitle: 'Primary Language: C++',
     description:
       'Consistent algorithmic practice focused on time-space trade-offs, clean C++ implementations, and core problem-solving patterns.',

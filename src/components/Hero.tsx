@@ -227,7 +227,7 @@ export function Hero() {
                     Problem Solving
                   </p>
                   <p className="mt-1 font-display text-xl font-bold text-[var(--text-primary)]">
-                    400+ LeetCode
+                    700+ LeetCode
                   </p>
                   <p className="mt-0.5 text-xs text-[var(--text-muted)]">C++ · DSA</p>
                 </div>

@@ -93,9 +93,9 @@ export function Contact() {
         EMAILJS_SERVICE_ID,
         EMAILJS_TEMPLATE_ID,
         {
-          from_name: form.name.trim(),
-          user_email: form.email.trim(),
-          subject: form.subject.trim(),
+          name: form.name.trim(),
+          email: form.email.trim(),
+          title: form.subject.trim(),
           message: form.message.trim(),
         },
         { publicKey: EMAILJS_PUBLIC_KEY },
@@ -300,15 +300,14 @@ export function Contact() {
               {status.type !== 'idle' ? (
                 <div
                   role="status"
-                  className={`mt-4 flex items-start gap-2.5 rounded-xl border p-3.5 text-xs leading-relaxed ${
-                    status.type === 'success'
+                  className={`mt-4 flex items-start gap-2.5 rounded-xl border p-3.5 text-xs leading-relaxed ${status.type === 'success'
                       ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
                       : status.type === 'error'
                         ? 'border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-300'
                         : status.type === 'unconfigured'
                           ? 'border-amber-500/30 bg-amber-500/10 text-amber-800 dark:text-amber-200'
                           : 'border-[var(--border-subtle)] bg-[var(--bg-secondary)] text-[var(--text-secondary)]'
-                  }`}
+                    }`}
                 >
                   {status.type === 'success' ? (
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
